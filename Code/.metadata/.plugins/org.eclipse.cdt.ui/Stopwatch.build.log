@@ -1,0 +1,36 @@
+20:45:41 **** Incremental Build of configuration Debug for project Stopwatch ****
+make all 
+Building file: ../STW.c
+Invoking: AVR Compiler
+avr-gcc -Wall -g2 -gstabs -O0 -fpack-struct -fshort-enums -ffunction-sections -fdata-sections -std=gnu99 -funsigned-char -funsigned-bitfields -mmcu=atmega32 -DF_CPU=1000000UL -MMD -MP -MF"STW.d" -MT"STW.o" -c -o "STW.o" "../STW.c"
+In file included from ../STW.c:9:
+c:/winavr-20100110/lib/gcc/../../avr/include/util/delay.h:90:3: warning: #warning "Compiler optimizations disabled; functions from <util/delay.h> won't work as designed"
+Finished building: ../STW.c
+ 
+Building target: Stopwatch.elf
+Invoking: AVR C Linker
+avr-gcc -Wl,-Map,Stopwatch.map -mmcu=atmega32 -o "Stopwatch.elf"  ./STW.o   
+Finished building target: Stopwatch.elf
+ 
+Invoking: AVR Create Extended Listing
+avr-objdump -h -S Stopwatch.elf  >"Stopwatch.lss"
+Finished building: Stopwatch.lss
+ 
+Invoking: Print Size
+avr-size --format=avr --mcu=atmega32 Stopwatch.elf
+AVR Memory Usage
+----------------
+Device: atmega32
+
+Program:    5674 bytes (17.3% Full)
+(.text + .data + .bootloader)
+
+Data:         18 bytes (0.9% Full)
+(.data + .bss + .noinit)
+
+
+Finished building: sizedummy
+ 
+
+20:45:42 Build Finished. 0 errors, 1 warnings. (took 792ms)
+
